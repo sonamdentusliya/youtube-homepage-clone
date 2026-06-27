@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>YouTube.com Clone</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/general.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/video.css">
+    <link rel="stylesheet" href="styles/sidebar.css">
+  </head>
+  <body>
+    <header class="header">
+      <div class="left-section">
+        <img class="hamburger-menu" src="icons/hamburger-menu.svg">
+        <img class="youtube-logo" src="icons/youtube-logo.svg">
+      </div>
+      <div class="middle-section">
+        <input class="search-bar" type="text" placeholder="Search">
+        <button class="search-button">
+          <img class="search-icon" src="icons/search.svg">
+          <div class="tooltip">Search</div>
+        </button>
+        <!-- Put position absolute inside position relative -->
+        <button class="voice-search-button">
+          <img class="voice-search-icon" src="icons/voice-search-icon.svg">
+          <div class="tooltip">Search with your voice</div>
+        </button>
+      </div>
+      <div class="right-section">
+        <div class="upload-icon-container">
+          <img class="upload-icon" src="icons/upload.svg">
+          <div class="tooltip">Create</div>
+        </div>
+        <img class="youtube-apps-icon" src="icons/youtube-apps.svg">
+        <div class="notifications-icon-container">
+          <img class="notifications-icon" src="icons/notifications.svg">
+          <div class="notifications-count">3</div>
+        </div>
+        <img class="current-user-picture" src="channel-pictures/my-channel.jpeg">
+      </div>
+    </header>
+
+    <nav class="sidebar">
+      <div class="sidebar-link">
+        <img src="icons/home.svg">
+        <div>Home</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/explore.svg">
+        <div>Explore</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/subscriptions.svg">
+        <div>Subscriptions</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/originals.svg">
+        <div>Originals</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/youtube-music.svg">
+        <div>YouTube Music</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/library.svg">
+        <div>Library</div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="video-grid">
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://youtu.be/5-jC-7vsLhs?si=idYWjZTx-jSH-fIc" target="_blank">
+                <img class="thumbnail" src="thumbnails/thumbnail-1.avif">
+            </a>
+            <div class="video-time">4:27</div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img class="profile-picture" src="channel-pictures/channel-1.jpeg">
+            </div>
+            <div class="video-info">
+              <p class="video-title">
+                Bairan Song &#8211; Radha Krishna Full Version ❤️
+              </p>
+              <p class="video-author">
+                Radhekrishn
+              </p>
+              <p class="video-stats">
+                211k views &#183; 4 weeks ago
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://youtu.be/lDeDgyDwt6k?si=uFNISAjCxKJPQW4Z" target="_blank">
+                <img class="thumbnail" src="thumbnails/thumbnail-2.avif">
+            </a>
+            <div class="video-time">30:39</div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img class="profile-picture" src="channel-pictures/channel-2.jpeg">
+            </div>
+            <div class="video-info">
+              <p class="video-title">
+                How to Train Your Brain to Think in English (Stop Translating!) | Podcast for Easy Conversation
+              </p>
+              <p class="video-author">
+                English Conversation Podcast
+              </p>
+              <p class="video-stats">
+                1.1M views &#183; 5 months ago
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://youtu.be/HOYpAgWPTps?si=o-laegHIDiwF0Hrf" target="_blank">
+                <img class="thumbnail" src="thumbnails/thumbnail-3.avif">
+            </a>
+            <div class="video-time">40:51</div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img class="profile-picture" src="channel-pictures/channel-3.jpeg">
+            </div>
+            <div class="video-info">
+              <p class="video-title">
+                Ice Cream | Funny Episodes | Mr Bean Cartoon World
+              </p>
+              <p class="video-author">
+                Mr Bean World
+              </p>
+              <p class="video-stats">
+                121M views &#183; 7 year ago
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://youtu.be/wPc6mANhIj4?si=FAhGm9gCqy8NC8t6" target="_blank">
+                <img class="thumbnail" src="thumbnails/thumbnail-4.avif">
+            </a>
+            <div class="video-time">03:55</div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img class="profile-picture" src="channel-pictures/channel-4.jpeg">
+            </div>
+            <div class="video-info">
+              <p class="video-title">
+                 CREATE COFFEE APP IN 2 MIN USING PYTHON & LEARN PYTHON BY BUILDING SIMPLE PROJECTS
+              </p>
+              <p class="video-author">
+                CodeNust
+              </p>
+              <p class="video-stats">
+                548k views &#183; 1 year ago
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://youtu.be/2xD_2akeGfY?si=3cQ4OIB0gvwFIZp1" target="_blank">
+                <img class="thumbnail" src="thumbnails/thumbnail-5.avif">
+            </a>
+            <div class="video-time">22:35</div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img class="profile-picture" src="channel-pictures/channel-5.jpeg">
+            </div>
+            <div class="video-info">
+              <p class="video-title">
+                How to Sound Instantly Confident in English
+              </p>
+              <p class="video-author">
+                Aleena Pais Live
+              </p>
+              <p class="video-stats">
+                39K views &#183; 7 days ago
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://youtu.be/vH7kCnulptw?si=Yv_cdNoN04sWnZ_U" target="_blank">
+                <img class="thumbnail" src="thumbnails/thumbnail-6.avif">
+            </a>
+            <div class="video-time">17:31</div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img class="profile-picture" src="channel-pictures/channel-6.jpeg">
+            </div>
+            <div class="video-info">
+              <p class="video-title">
+                A playlist cuz kanhi is your safe place 🦚🪷🪈🦢
+              </p>
+              <p class="video-author">
+                Devotional Path
+              </p>
+              <p class="video-stats">
+                141M views &#183; 1 year ago
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://youtu.be/YP3SftccUxQ?si=ycRbMBFWbJHIkfbV" target="_blank">
+                <img class="thumbnail" src="thumbnails/thumbnail-7.avif">
+            </a>
+            <div class="video-time">02:54</div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img class="profile-picture" src="channel-pictures/channel-7.jpg">
+            </div>
+            <div class="video-info">
+              <p class="video-title">
+                 40 Things To Do When You’re Bored At Home ✨ (fun, productive & cozy ideas)
+              </p>
+              <p class="video-author">
+                Blissy Coner
+              </p>
+              <p class="video-stats">
+                123k views &#183; 4 months ago
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://youtu.be/0RxUcKE13ZI?si=hLCKDa1UQ2qsO-rW" target="_blank">
+                <img class="thumbnail" src="thumbnails/thumbnail-8.avif">
+            </a>
+            <div class="video-time">03:05</div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img class="profile-picture" src="channel-pictures/channel-8.jpg">
+            </div>
+            <div class="video-info">
+              <p class="video-title">
+                Bandhu 2.0 | Shahid, Kriti, Rashmika| Pritam | Kavita | Neeraj | Irshad K | Cocktail 2
+              </p>
+              <p class="video-author">
+                Sony Music India
+              </p>
+              <p class="video-stats">
+                25M views &#183; 4 months ago 
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
